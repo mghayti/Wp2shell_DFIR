@@ -1,11 +1,9 @@
 # Incident Response Report — WordPress Pre-Auth RCE to Full Server Compromise
 
-> **Classification:** CONFIDENTIAL — Internal Use Only  
 > **Report ID:** IR-2026-0731-001  
-> **Date of Incident:** July 31, 2026  
-> **Date of Report:** August 2, 2026  
+> **Date of Incident:** July 31, 2026   
 > **Analyst:** Mohamed Ghayati — Cybersecurity Engineer  
-> **Organization:** Alliance Systems — Internal Security Team
+
 
 ---
 
